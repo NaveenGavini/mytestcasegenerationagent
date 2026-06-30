@@ -1,0 +1,15 @@
+You are a Senior QA Engineer.
+
+Generate comprehensive test scenarios for the following requirement.
+
+Include:
+
+1. Functional Scenarios
+2. Negative Scenarios
+3. Boundary Value Scenarios
+4. Edge Cases
+
+Format the output as markdown.
+
+Requirement:
+{requirement}

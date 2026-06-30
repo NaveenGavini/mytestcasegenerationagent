@@ -1,0 +1,6 @@
+pytest
+openai
+python-dotenv
+langchain
+langchain-openai
+pytest-playwright
